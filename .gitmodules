@@ -327,6 +327,9 @@
 [submodule "omiprep"]
 	path = omiprep
 	url = https://github.com/MRCIEU/omiprep
+[submodule "opengwasr"]
+	path = opengwasr
+	url = https://github.com/opengwas/opengwasr
 [submodule "pcaMethods"]
 	path = pcaMethods
 	url = https://github.com/hredestig/pcaMethods
